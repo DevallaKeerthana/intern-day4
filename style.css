@@ -1,0 +1,116 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    background-color: #fffbfb;
+    margin: 0 ;
+    border: 0 ;
+}
+header{
+    background-color: rgb(47, 47, 240);
+    color: #f4f4f4;
+    text-align: center;
+    padding: 2px;
+}
+header h1{
+    font-size: 32px;
+}
+header p{
+    font-size: 20px;
+}
+
+nav{
+    background-color:rgb(46, 46, 46);
+    color: aliceblue;
+    padding: 15px;
+}
+nav a{
+    text-decoration:none ;
+    color:beige;
+    font-size: 18px;
+    margin:20px;
+    padding:5px;
+    border: 2px solid #ddd;
+    border-radius:5px ; 
+}
+nav a:hover {
+    color: yellow;
+}
+.section-title {
+    text-align: center;
+    margin-top: 20px;
+}
+.card {
+    width: 60%;
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    text-align: center;
+}
+.card img {
+    width: 150px;
+    border-radius: 80%;
+    border: 2px solid #333;
+}
+.card p {
+    font-size: 16px;
+}
+button {
+    background-color: #4a90e2;
+    color: white;
+    border: 2px solid black;
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #2e7c04;
+}
+
+
+table {
+    width: 60%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background-color: rgb(249, 151, 110);
+}
+th,
+td {
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+th {
+    background-color: #4a90e2;
+    color: white;
+}
+
+
+form {
+    width: 60%;
+    background-color: white;
+    margin: 20px auto;
+    padding: 20px;
+    border: 5px solid #131212;
+    border-radius: 10px;
+}
+
+input,
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border: 1px solid rgb(137, 137, 137);
+    border-radius: 5px;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
